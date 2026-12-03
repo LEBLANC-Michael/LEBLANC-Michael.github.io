@@ -3,321 +3,311 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Michaël Leblanc — Élève-ingénieur IA</title>
-<meta name="description" content="Michaël Leblanc, élève-ingénieur IA (EPISEN). Machine learning, computer vision, data science. Stage de fin d'études dès mars 2027.">
+<title>Michaël Leblanc — Stage de fin d'études IA / Data (mars 2027)</title>
+<meta name="description" content="Michaël Leblanc, élève-ingénieur IA (EPISEN, CTI). Recherche un stage de fin d'études de 6 mois dès mars 2027 en machine learning, computer vision ou data science.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#04060d;--deep:#070b18;--glass:#0c1226cc;--line:#1c2645;--txt:#eef1fa;--mute:#8d97b5;--star:#ffe8b0;--teal:#7ee3d0;--violet:#a99bff;--rose:#ff9eb5}
+:root{--ink:#04060d;--glass:#0c1226d9;--line:#1f2a4b;--txt:#eef1fa;--mute:#8d97b5;--star:#ffe8b0;--teal:#7ee3d0;--violet:#a99bff}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--ink);color:var(--txt);font-family:'Manrope',system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--ink);color:var(--txt);font-family:'Manrope',system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-::selection{background:var(--star);color:#000}
 #sky{position:fixed;inset:0;z-index:0}
 main,nav,footer{position:relative;z-index:2}
-.wrap{max-width:1140px;margin:0 auto;padding:0 28px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
 .mono{font-family:'IBM Plex Mono',monospace}
 
-nav{position:fixed;top:0;left:0;right:0;z-index:30;transition:.3s}
-nav.solid{background:#04060dd9;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.02em}
-.brand i{width:9px;height:9px;border-radius:50%;background:var(--star);box-shadow:0 0 12px var(--star),0 0 30px var(--star)}
-nav ul{display:flex;gap:30px;list-style:none;font-size:.9rem;color:var(--mute)}
-nav ul a:hover{color:var(--txt)}
-nav .cta{font-size:.85rem;padding:8px 16px;border:1px solid var(--line);border-radius:99px}
-nav .cta:hover{border-color:var(--star);color:var(--star)}
+nav{position:fixed;top:0;left:0;right:0;z-index:30;background:#04060dd9;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700}
+.brand i{width:8px;height:8px;border-radius:50%;background:var(--star);box-shadow:0 0 12px var(--star)}
+nav ul{display:flex;gap:26px;list-style:none;font-size:.9rem;color:var(--mute)}
+nav ul a:hover,nav ul a.act{color:var(--star)}
+.avail{font-size:.8rem;font-weight:600;padding:7px 14px;border-radius:99px;background:#7ee3d01a;color:var(--teal);border:1px solid #7ee3d055;white-space:nowrap}
+.avail::before{content:"●";margin-right:6px;animation:blink 2s infinite}
+@keyframes blink{50%{opacity:.3}}
 
 /* HERO */
-.hero{min-height:100vh;display:flex;align-items:center;padding-top:68px}
-.coord{font-family:'IBM Plex Mono';font-size:.78rem;color:var(--teal);letter-spacing:.14em;text-transform:uppercase;margin-bottom:26px;display:flex;gap:18px;flex-wrap:wrap}
-.coord span{opacity:.8}
-h1{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(3rem,8.5vw,7rem);line-height:.98;letter-spacing:-.03em}
-h1 em{font-style:italic;color:var(--star)}
-.intro{max-width:600px;margin:30px 0 40px;font-size:1.12rem;color:var(--mute)}
-.intro b{color:var(--txt);font-weight:600}
-.actions{display:flex;gap:14px;flex-wrap:wrap}
-.b{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:99px;font-weight:600;font-size:.95rem;transition:.25s}
+.hero{padding:150px 0 70px}
+.kick{font-family:'IBM Plex Mono';font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:18px}
+h1{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(2.6rem,7vw,5rem);line-height:1;letter-spacing:-.03em}
+.role{font-family:'Fraunces';font-style:italic;font-weight:300;color:var(--star);font-size:clamp(1.3rem,3vw,2rem);margin:12px 0 22px}
+.pitch{max-width:640px;color:#c9d0e4;font-size:1.1rem;margin-bottom:30px}
+.pitch b{color:var(--txt)}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.b{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:600;font-size:.93rem;transition:.2s}
 .b.main{background:var(--star);color:#111}
-.b.main:hover{box-shadow:0 0 40px #ffe8b088;transform:translateY(-2px)}
+.b.main:hover{box-shadow:0 0 30px #ffe8b077;transform:translateY(-2px)}
 .b.ghost{border:1px solid var(--line);background:#ffffff08}
 .b.ghost:hover{border-color:var(--teal);color:var(--teal)}
-.scroll{margin-top:70px;font-family:'IBM Plex Mono';font-size:.72rem;letter-spacing:.2em;color:var(--mute);display:flex;align-items:center;gap:12px}
-.scroll::before{content:"";width:40px;height:1px;background:var(--mute)}
 
-section{padding:120px 0}
-.eyebrow{font-family:'IBM Plex Mono';font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
-h2{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.05;letter-spacing:-.02em;margin-bottom:18px}
-h2 em{font-style:italic;color:var(--star)}
-.lede{color:var(--mute);max-width:620px;margin-bottom:56px;font-size:1.05rem}
+/* FICHE EXPRESS */
+.facts{margin-top:50px;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:18px;background:var(--glass);backdrop-filter:blur(10px)}
+.facts div{padding:20px 22px;border-right:1px solid var(--line)}
+.facts div:last-child{border:none}
+.facts small{display:block;font-family:'IBM Plex Mono';font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.facts b{font-size:.98rem;font-weight:600}
 
-/* CHIFFRES */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:22px;background:var(--glass);backdrop-filter:blur(10px);overflow:hidden}
-.stat{padding:30px 26px;border-right:1px solid var(--line)}
-.stat:last-child{border:none}
-.stat b{display:block;font-family:'Fraunces';font-weight:300;font-size:2.6rem;line-height:1;color:var(--star)}
-.stat span{display:block;margin-top:10px;font-size:.88rem;color:var(--mute)}
+section{padding:80px 0}
+.head{display:flex;align-items:baseline;gap:16px;margin-bottom:34px;border-bottom:1px solid var(--line);padding-bottom:16px}
+.head .n{font-family:'IBM Plex Mono';color:var(--teal);font-size:.85rem}
+h2{font-family:'Fraunces';font-weight:300;font-size:clamp(1.9rem,4vw,2.6rem);letter-spacing:-.02em}
+.head p{margin-left:auto;color:var(--mute);font-size:.9rem;text-align:right}
 
-/* CONSTELLATION */
-.dome{position:relative;height:560px;border:1px solid var(--line);border-radius:28px;background:radial-gradient(ellipse at 50% 120%,#1a2550 0%,#070b18 60%,#04060d 100%);overflow:hidden}
-.dome::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,transparent 60%,#04060d 100%);pointer-events:none}
-.dome svg{position:absolute;inset:0;width:100%;height:100%}
-.dome line{stroke:#ffe8b055;stroke-width:1;stroke-dasharray:4 6;animation:dash 20s linear infinite}
-@keyframes dash{to{stroke-dashoffset:-200}}
-.node{position:absolute;transform:translate(-50%,-50%);background:none;border:none;color:var(--txt);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:10px;font:inherit;z-index:3}
-.node .dot{width:16px;height:16px;border-radius:50%;background:var(--c);box-shadow:0 0 0 6px #ffffff10,0 0 22px var(--c),0 0 60px var(--c);transition:.3s;animation:pulse 3s ease-in-out infinite}
-.node:nth-child(2) .dot{animation-delay:.6s}.node:nth-child(3) .dot{animation-delay:1.2s}.node:nth-child(4) .dot{animation-delay:1.8s}
-@keyframes pulse{50%{box-shadow:0 0 0 12px #ffffff08,0 0 30px var(--c),0 0 80px var(--c)}}
-.node .lbl{font-size:.82rem;font-weight:600;white-space:nowrap;padding:5px 12px;border-radius:99px;background:#04060dcc;border:1px solid var(--line);transition:.3s}
-.node:hover .dot,.node.on .dot{transform:scale(1.5)}
-.node:hover .lbl,.node.on .lbl{border-color:var(--c);color:var(--c)}
-.cname{position:absolute;bottom:22px;left:28px;font-family:'Fraunces';font-style:italic;color:#ffe8b088;font-size:1.05rem;z-index:3}
-.cname small{display:block;font-family:'IBM Plex Mono';font-style:normal;font-size:.68rem;letter-spacing:.18em;color:var(--mute)}
-.hint{position:absolute;top:22px;right:28px;font-family:'IBM Plex Mono';font-size:.7rem;letter-spacing:.14em;color:var(--mute);z-index:3}
+/* CARTES (expérience + projets) */
+.card{border:1px solid var(--line);border-radius:18px;background:var(--glass);backdrop-filter:blur(10px);padding:28px 30px;margin-bottom:20px;transition:.25s}
+.card:hover{border-color:#ffe8b04d}
+.top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start}
+.card h3{font-size:1.25rem;font-weight:700;line-height:1.3}
+.org{color:var(--star);font-weight:500;margin-top:2px}
+.date{font-family:'IBM Plex Mono';font-size:.8rem;color:var(--mute);text-align:right;white-space:nowrap}
+.date span{display:block;color:var(--teal)}
+.card ul{list-style:none;margin:16px 0 0}
+.card li{position:relative;padding:5px 0 5px 20px;color:#c9d0e4}
+.card li::before{content:"";position:absolute;left:2px;top:14px;width:7px;height:7px;border-radius:2px;background:var(--star);opacity:.7}
+.card li b{color:var(--txt)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.tags span{font-family:'IBM Plex Mono';font-size:.74rem;padding:3px 9px;border-radius:6px;background:#ffffff0c;color:#c9d0e4;border:1px solid #ffffff12}
 
-/* FICHE PROJET */
-.panel{margin-top:28px;display:grid;grid-template-columns:1.25fr 1fr;gap:28px;border:1px solid var(--line);border-radius:28px;background:var(--glass);backdrop-filter:blur(12px);padding:40px;min-height:330px}
-.panel .tag{display:inline-block;font-family:'IBM Plex Mono';font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--pc);border:1px solid var(--pc);border-radius:99px;padding:4px 12px;margin-bottom:16px}
-.panel h3{font-family:'Fraunces';font-weight:600;font-size:2.2rem;line-height:1.1;margin-bottom:14px}
-.panel p{color:var(--mute);margin-bottom:16px}
-.panel ul{list-style:none;margin-bottom:22px}
-.panel li{padding:7px 0 7px 22px;position:relative;color:#cfd5e8;font-size:.95rem}
-.panel li::before{content:"✦";position:absolute;left:0;color:var(--pc);font-size:.8rem;top:9px}
-.kpi{display:flex;flex-direction:column;justify-content:center;border-left:1px solid var(--line);padding-left:28px}
-.kpi b{font-family:'Fraunces';font-weight:300;font-size:clamp(3rem,6vw,4.6rem);line-height:1;color:var(--pc)}
-.kpi span{color:var(--mute);margin:10px 0 24px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
-.chips span{font-family:'IBM Plex Mono';font-size:.75rem;padding:4px 10px;border-radius:8px;background:#ffffff0d;color:#cfd5e8}
-.repo{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--pc)}
-.repo:hover{text-decoration:underline}
-.fade{animation:fade .5s ease}
-@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-
-/* PARCOURS */
-.orbit{position:relative;padding-left:46px}
-.orbit::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:1px;background:linear-gradient(var(--star),var(--violet),transparent)}
-.step{position:relative;margin-bottom:34px;padding:30px 32px;border:1px solid var(--line);border-radius:22px;background:var(--glass);backdrop-filter:blur(10px);transition:.3s}
-.step:hover{border-color:#ffe8b055;transform:translateX(6px)}
-.step::before{content:"";position:absolute;left:-42px;top:36px;width:15px;height:15px;border-radius:50%;background:var(--ink);border:2px solid var(--star);box-shadow:0 0 14px var(--star)}
-.step .when{font-family:'IBM Plex Mono';font-size:.78rem;color:var(--teal);letter-spacing:.08em}
-.step h3{font-size:1.3rem;margin:8px 0 4px}
-.step .where{color:var(--star);font-size:.95rem;margin-bottom:12px}
-.step ul{list-style:none}
-.step li{color:var(--mute);padding:4px 0 4px 20px;position:relative}
-.step li::before{content:"—";position:absolute;left:0;color:#ffe8b088}
-.flag{display:inline-block;margin-left:8px;font-size:.72rem;font-family:'IBM Plex Mono';color:var(--violet);border:1px solid #a99bff55;border-radius:99px;padding:2px 10px;vertical-align:middle}
+/* PROJETS */
+.proj{display:grid;grid-template-columns:1fr 210px;gap:28px}
+.proj .ctx{font-family:'IBM Plex Mono';font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--violet)}
+.proj h3{margin:6px 0 8px}
+.proj .why{color:var(--mute)}
+.res{border-left:1px solid var(--line);padding-left:24px;display:flex;flex-direction:column;justify-content:center}
+.res small{font-family:'IBM Plex Mono';font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.res b{font-family:'Fraunces';font-weight:300;font-size:2.5rem;line-height:1.05;color:var(--star);margin:6px 0}
+.res span{font-size:.85rem;color:#c9d0e4}
+.res a{margin-top:16px;font-weight:600;font-size:.88rem;color:var(--teal)}
+.res a:hover{text-decoration:underline}
 
 /* COMPETENCES */
-.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-.sk{border:1px solid var(--line);border-radius:22px;padding:30px;background:var(--glass);backdrop-filter:blur(10px)}
-.sk h3{font-family:'Fraunces';font-weight:600;font-size:1.3rem;margin-bottom:16px;display:flex;align-items:center;gap:12px}
-.sk h3 i{font-style:normal;font-size:1.1rem}
-.sk div{display:flex;flex-wrap:wrap;gap:8px}
-.sk span{padding:6px 13px;border:1px solid var(--line);border-radius:99px;font-size:.88rem;transition:.2s}
-.sk span:hover{border-color:var(--teal);color:var(--teal)}
-
-/* LANGUES / BENEVOLAT */
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
-.lang{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
-.lang:last-child{border:none}
-.lang em{font-style:normal;color:var(--mute);font-size:.9rem}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sk{border:1px solid var(--line);border-radius:16px;background:var(--glass);padding:22px 24px}
+.sk h4{font-size:.95rem;margin-bottom:12px;color:var(--star);font-weight:600}
+.sk p{color:#c9d0e4;font-size:.93rem}
+.extra{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.row{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--line);font-size:.93rem}
+.row:last-child{border:none}
+.row em{font-style:normal;color:var(--mute)}
 
 /* CONTACT */
-.contact{text-align:center;padding:160px 0}
-.contact h2{font-size:clamp(2.6rem,7vw,5.2rem)}
-.contact .lede{margin:0 auto 40px}
+.contact{text-align:center;padding:100px 0 120px}
+.contact h2{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:14px}
+.contact p{color:var(--mute);max-width:560px;margin:0 auto 30px}
 .contact .actions{justify-content:center}
-footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute);font-size:.82rem}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mute);font-size:.8rem;text-align:center}
 
-.rv{opacity:0;transform:translateY(30px);transition:1s cubic-bezier(.2,.7,.2,1)}
+.rv{opacity:0;transform:translateY(24px);transition:.8s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
-
-@media(max-width:900px){
+@media(max-width:860px){
   nav ul{display:none}
-  .stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:none}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
-  .panel{grid-template-columns:1fr;padding:28px}.kpi{border-left:none;padding-left:0;border-top:1px solid var(--line);padding-top:24px}
-  .skills,.duo{grid-template-columns:1fr}
-  .dome{height:460px}.node .lbl{font-size:.72rem;padding:4px 9px}
+  .facts{grid-template-columns:1fr 1fr}.facts div:nth-child(2){border-right:none}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .proj{grid-template-columns:1fr}.res{border-left:none;padding-left:0;border-top:1px solid var(--line);padding-top:16px}
+  .skills,.extra{grid-template-columns:1fr}.head p{display:none}.date{text-align:left}
 }
 </style>
 </head>
 <body>
 <canvas id="sky"></canvas>
 
-<nav id="nav"><div class="wrap">
+<nav><div class="wrap">
   <a href="#" class="brand"><i></i>Michaël Leblanc</a>
-  <ul><li><a href="#projets">Projets</a></li><li><a href="#parcours">Parcours</a></li><li><a href="#competences">Compétences</a></li></ul>
-  <a href="#contact" class="cta">Me contacter</a>
+  <ul><li><a href="#experience">Expérience</a></li><li><a href="#projets">Projets</a></li><li><a href="#formation">Formation</a></li><li><a href="#competences">Compétences</a></li><li><a href="#contact">Contact</a></li></ul>
+  <span class="avail">Dispo mars 2027</span>
 </div></nav>
 
 <main>
 <header class="hero"><div class="wrap">
-  <div class="coord"><span>◉ Orly · Halluin</span><span>EPISEN · UPEC</span><span>Option IA · M2</span></div>
-  <h1>J'apprends aux<br>machines à <em>voir</em>,<br>à <em>lire</em> et à <em>prévoir</em>.</h1>
-  <p class="intro">Élève-ingénieur en dernière année, je conçois des applications complètes de <b>machine learning</b>, de <b>computer vision</b> et de <b>data science</b>, du modèle jusqu'au tableau de bord, avec tests automatisés. Je cherche un <b>stage de fin d'études de 6 mois dès mars 2027</b>.</p>
+  <p class="kick">Recherche stage de fin d'études · 6 mois · dès mars 2027</p>
+  <h1>Michaël Leblanc</h1>
+  <p class="role">Élève-ingénieur IA · Computer vision &amp; data science</p>
+  <p class="pitch">Je construis des applications de machine learning <b>de bout en bout</b> : données réelles, modèle, tableau de bord et <b>tests automatisés</b>. 2 stages dont <b>5 mois à l'international</b> (Viêt Nam, en anglais).</p>
   <div class="actions">
-    <a href="#projets" class="b main">Explorer mes projets ✦</a>
+    <a href="mailto:michael.leblanc1305@gmail.com?subject=Stage%20de%20fin%20d'%C3%A9tudes%20-%20IA%20%2F%20Data" class="b main">✉ Me contacter</a>
+    <a href="#projets" class="b ghost">Voir les projets ↓</a>
     <a href="https://github.com/LEBLANC-Michael" target="_blank" class="b ghost">GitHub ↗</a>
   </div>
-  <div class="scroll">FAIRE DÉFILER LE CIEL</div>
+
+  <div class="facts">
+    <div><small>Poste visé</small><b>Stage ML · CV · Data</b></div>
+    <div><small>Disponibilité</small><b>Mars 2027 · 6 mois</b></div>
+    <div><small>Localisation</small><b>Orly (94) · Halluin (59)<br>Mobile partout en France</b></div>
+    <div><small>Langues</small><b>Anglais pro (TOEIC 845)<br>FR · NL natifs</b></div>
+  </div>
 </div></header>
 
-<section style="padding-top:20px"><div class="wrap rv">
-  <div class="stats">
-    <div class="stat"><b data-n="5540">0</b><span>km de traînées d'avion évitées sur un New York – Londres</span></div>
-    <div class="stat"><b data-n="8978">0</b><span>commentaires analysés en NLP multilingue</span></div>
-    <div class="stat"><b data-n="89.7" data-d="1">0</b><span>% des joueurs classés dans leur équipe en vidéo</span></div>
-    <div class="stat"><b data-n="845">0</b><span>au TOEIC, après 5 mois de stage au Viêt Nam</span></div>
-  </div>
+<section id="experience"><div class="wrap rv">
+  <div class="head"><span class="n">01</span><h2>Expérience</h2><p>8 mois de stage</p></div>
+
+  <article class="card">
+    <div class="top">
+      <div><h3>Stagiaire développeur logiciel – Planétarium</h3><div class="org">USTH · Hanoï, Viêt Nam</div></div>
+      <div class="date"><span>Mai – sept. 2026</span>5 mois · en anglais</div>
+    </div>
+    <ul>
+      <li>Développé <b>StellariumToDarkMatter</b>, un outil Python (interface Tkinter et ligne de commande) qui <b>convertit automatiquement</b> les scripts Stellarium vers le logiciel de dôme DigitalSky Dark Matter.</li>
+      <li>Livré sous forme d'<b>archive autonome, sans dépendance</b>, utilisable directement par l'équipe du planétarium.</li>
+      <li>Écrit des scripts de spectacles sous dôme (caméra, images et données du ciel synchronisées), en autonomie et en anglais.</li>
+    </ul>
+    <div class="tags"><span>Python</span><span>Tkinter</span><span>CLI</span><span>Stellarium</span><span>Anglais</span></div>
+  </article>
+
+  <article class="card">
+    <div class="top">
+      <div><h3>Stagiaire électronique et programmation embarquée</h3><div class="org">EGID / Fab Lab IMT Nord Europe · Lille</div></div>
+      <div class="date"><span>Juin – août 2025</span>3 mois</div>
+    </div>
+    <ul>
+      <li>Programmé une carte <b>Arduino</b> qui synchronise <b>4 bras motorisés</b> pour des tests de recherche sur la sécrétion d'insuline.</li>
+      <li>Conçu et fabriqué une pièce sur mesure compatible avec l'automate de laboratoire <b>Beckman Coulter Access 2</b>.</li>
+    </ul>
+    <div class="tags"><span>Arduino</span><span>C</span><span>SolidWorks</span><span>Fusion 360</span><span>Recherche biomédicale</span></div>
+  </article>
 </div></section>
 
 <section id="projets"><div class="wrap rv">
-  <p class="eyebrow">✦ Projets · github.com/LEBLANC-Michael</p>
-  <h2>Une constellation de <em>projets</em></h2>
-  <p class="lede">Ancien stagiaire en planétarium, j'ai rangé mes projets dans le ciel. Cliquez sur une étoile pour ouvrir sa fiche.</p>
+  <div class="head"><span class="n">02</span><h2>Projets</h2><p>Code public sur GitHub</p></div>
 
-  <div class="dome" id="dome">
-    <svg id="lines"></svg>
-    <button class="node" style="left:18%;top:30%;--c:#7ee3d0" data-i="0"><span class="dot"></span><span class="lbl">Football Tactical AI</span></button>
-    <button class="node" style="left:42%;top:62%;--c:#ffe8b0" data-i="1"><span class="dot"></span><span class="lbl">Contrail Route Optimizer</span></button>
-    <button class="node" style="left:64%;top:24%;--c:#a99bff" data-i="2"><span class="dot"></span><span class="lbl">Orbital Collision Watch</span></button>
-    <button class="node" style="left:82%;top:58%;--c:#ff9eb5" data-i="3"><span class="dot"></span><span class="lbl">EMG Gestures</span></button>
-    <button class="node" style="left:28%;top:80%;--c:#8fc7ff" data-i="4"><span class="dot"></span><span class="lbl">Brand Pulse</span></button>
-    <div class="hint">CLIQUEZ SUR UNE ÉTOILE</div>
-    <div class="cname"><small>CONSTELLATION</small>Machina Leblancis</div>
-  </div>
+  <article class="card proj">
+    <div>
+      <span class="ctx">Computer vision · Projet personnel · 2026</span>
+      <h3>Football Tactical AI</h3>
+      <p class="why">Transformer une vidéo brute de match en statistiques fiables par joueur.</p>
+      <ul>
+        <li>Détection et suivi des joueurs et du ballon (<b>YOLOv8, ByteTrack</b>), lecture des numéros de maillot par <b>OCR</b>.</li>
+        <li>Classification d'équipe par couleur de maillot et <b>correction automatique</b> des erreurs de suivi.</li>
+        <li>Calibration du terrain par homographie : distances en mètres, vitesses en km/h, sprints.</li>
+      </ul>
+      <div class="tags"><span>Python</span><span>YOLOv8</span><span>ByteTrack</span><span>OCR</span><span>Streamlit</span><span>pytest</span></div>
+    </div>
+    <div class="res"><small>Résultat</small><b>89,7 %</b><span>des détections classées dans la bonne équipe (8,5 % en V1)</span><a href="https://github.com/LEBLANC-Michael/football-tactical-ai" target="_blank">Voir le code ↗</a></div>
+  </article>
 
-  <div class="panel" id="panel"></div>
+  <article class="card proj">
+    <div>
+      <span class="ctx">Optimisation · Données réelles · Projet personnel</span>
+      <h3>Contrail Route Optimizer</h3>
+      <p class="why">Réduire l'impact climatique des avions en choisissant la bonne altitude de croisière.</p>
+      <ul>
+        <li>Optimiseur qui arbitre entre <b>carburant</b> et <b>traînées de condensation</b>, basé sur la physique réelle (critère de Schmidt-Appleman).</li>
+        <li>Données météo réelles et modèle de consommation publié dans la littérature.</li>
+        <li>Validé par <b>9 tests automatisés</b>, dont plusieurs comparés à des valeurs publiées.</li>
+      </ul>
+      <div class="tags"><span>Python</span><span>pycontrails</span><span>MetPy</span><span>Streamlit</span><span>pytest</span></div>
+    </div>
+    <div class="res"><small>Résultat · New York → Londres</small><b>−5 540 km</b><span>de traînées persistantes pour seulement +0,83 % de carburant</span><a href="https://github.com/LEBLANC-Michael/contrail-route-optimizer" target="_blank">Voir le code ↗</a></div>
+  </article>
+
+  <article class="card proj">
+    <div>
+      <span class="ctx">Signal biomédical · ML · Équipe de 4 (projet MESPI) · 2025-2026</span>
+      <h3>EMG Hand Gesture Classification</h3>
+      <p class="why">Reconnaître les gestes de la main à partir des muscles, pour commander une main prothétique.</p>
+      <ul>
+        <li>Extraction de caractéristiques (MAV, RMS, Waveform Length) sur la base <b>NinaPro DB1</b>.</li>
+        <li>Comparaison régression logistique, KNN et Random Forest en <b>validation croisée à 5 plis</b>.</li>
+        <li>Prototype complet : ESP32, application Flutter en Bluetooth, main imprimée en 3D.</li>
+      </ul>
+      <div class="tags"><span>Python</span><span>scikit-learn</span><span>Signal EMG</span><span>ESP32</span><span>Flutter</span></div>
+    </div>
+    <div class="res"><small>Échelle</small><b>52</b><span>mouvements de la main, 27 sujets, 10 capteurs</span><a href="https://github.com/LEBLANC-Michael/emg-hand-gesture-classification" target="_blank">Voir le code ↗</a></div>
+  </article>
+
+  <article class="card proj">
+    <div>
+      <span class="ctx">Data · Spatial · Projet personnel</span>
+      <h3>Orbital Collision Watch</h3>
+      <p class="why">Détecter les rapprochements dangereux entre débris spatiaux et satellites actifs.</p>
+      <ul>
+        <li>Téléchargement automatique de catalogues réels (CelesTrak) avec cache local et repli hors ligne.</li>
+        <li>Propagation d'orbites <b>SGP4 vectorisée</b>, détection de conjonctions et probabilité de collision.</li>
+        <li>Dashboard Streamlit avec globe 3D animé et curseur temporel.</li>
+      </ul>
+      <div class="tags"><span>Python</span><span>NumPy</span><span>SGP4</span><span>Streamlit</span><span>Visualisation 3D</span></div>
+    </div>
+    <div class="res"><small>Données</small><b>Réelles</b><span>débris de Cosmos 2251, Iridium 33, Fengyun-1C, Starlink</span><a href="https://github.com/LEBLANC-Michael/orbital-collision-watch" target="_blank">Voir le code ↗</a></div>
+  </article>
+
+  <article class="card proj">
+    <div>
+      <span class="ctx">NLP · Data · Projet personnel · 2026</span>
+      <h3>Brand Pulse – Analyse de sentiment</h3>
+      <p class="why">Mesurer l'image de marques à partir de ce que le public écrit en ligne.</p>
+      <ul>
+        <li>Collecte via l'API YouTube sur 12 semaines, nettoyage et agrégation avec Pandas.</li>
+        <li>Sentiment global et <b>par aspect</b> (qualité, design, service, prix) avec le modèle multilingue <b>XLM-RoBERTa</b>.</li>
+        <li>Résultats publiés dans un site de suivi hebdomadaire.</li>
+      </ul>
+      <div class="tags"><span>Python</span><span>Transformers</span><span>XLM-RoBERTa</span><span>Pandas</span><span>API YouTube</span></div>
+    </div>
+    <div class="res"><small>Volume</small><b>8 978</b><span>commentaires analysés</span><a href="https://github.com/LEBLANC-Michael/luxury-brand-pulse" target="_blank">Voir le code ↗</a></div>
+  </article>
 </div></section>
 
-<section id="parcours"><div class="wrap rv">
-  <p class="eyebrow">✦ Parcours</p>
-  <h2>Mes <em>orbites</em> jusqu'ici</h2>
-  <p class="lede">Deux stages, dont un à l'international, et une formation d'ingénieur en informatique et santé.</p>
-  <div class="orbit">
-    <div class="step">
-      <div class="when">MAI → SEPT. 2026 · 5 MOIS</div>
-      <h3>Stagiaire développeur logiciel – Planétarium <span class="flag">EN ANGLAIS</span></h3>
-      <div class="where">USTH · Hanoï, Viêt Nam</div>
-      <ul>
-        <li>Développé <b>StellariumToDarkMatter</b>, un outil Python (interface Tkinter + ligne de commande) qui convertit automatiquement les scripts Stellarium vers DigitalSky Dark Matter, livré en archive autonome sans dépendance.</li>
-        <li>Créé des scripts de spectacles sous dôme : caméra, images et données du ciel synchronisées.</li>
-      </ul>
+<section id="formation"><div class="wrap rv">
+  <div class="head"><span class="n">03</span><h2>Formation</h2><p>Diplôme CTI en 2027</p></div>
+  <article class="card">
+    <div class="top">
+      <div><h3>Diplôme d'ingénieur – Informatique et Santé, option IA</h3><div class="org">EPISEN · Université Paris-Est Créteil (UPEC) · habilitée CTI</div></div>
+      <div class="date"><span>2024 – 2027</span>M2 en cours</div>
     </div>
-    <div class="step">
-      <div class="when">JUIN → AOÛT 2025 · 3 MOIS</div>
-      <h3>Stagiaire électronique et programmation embarquée</h3>
-      <div class="where">EGID / Fab Lab IMT Nord Europe · Lille</div>
-      <ul>
-        <li>Programmé une carte Arduino pilotant la synchronisation de 4 bras motorisés pour des tests de recherche sur la sécrétion d'insuline.</li>
-        <li>Conçu et fabriqué une pièce sur mesure (SolidWorks, Fusion 360) compatible avec l'automate Beckman Coulter Access 2.</li>
-      </ul>
-    </div>
-    <div class="step">
-      <div class="when">2024 → 2027</div>
-      <h3>Diplôme d'ingénieur – Informatique et Santé, option IA</h3>
-      <div class="where">EPISEN · Université Paris-Est Créteil · habilitée CTI</div>
-      <ul>
-        <li>Data science, intelligence artificielle, traitement du signal biomédical, systèmes d'information de santé.</li>
-        <li>Projet de fin d'études : <b>TRAD</b>, système de communication voix et gestes (Whisper, MediaPipe), en cours.</li>
-      </ul>
-    </div>
-  </div>
+    <ul>
+      <li>Cours clés : data science, intelligence artificielle, traitement du signal biomédical, systèmes d'information de santé.</li>
+      <li>Projet de fin d'études : <b>TRAD</b>, traduction voix et gestes en temps réel (Whisper, MediaPipe) : plus de 90 % de reconnaissance vocale, 30 images/s, 8 gestes reconnus.</li>
+    </ul>
+  </article>
 </div></section>
 
 <section id="competences"><div class="wrap rv">
-  <p class="eyebrow">✦ Compétences</p>
-  <h2>La <em>boîte à outils</em></h2>
-  <p class="lede">Ce que j'utilise pour passer d'une idée à une application qui tourne.</p>
+  <div class="head"><span class="n">04</span><h2>Compétences</h2><p>Utilisées en projet ou en stage</p></div>
   <div class="skills">
-    <div class="sk"><h3><i>🧠</i>Machine & deep learning</h3><div><span>scikit-learn</span><span>PyTorch</span><span>TensorFlow</span><span>NLP</span><span>Transformers</span><span>Validation croisée</span><span>Random Forest</span><span>KNN</span><span>Régression logistique</span></div></div>
-    <div class="sk"><h3><i>👁️</i>Computer vision & signal</h3><div><span>Détection & suivi d'objets</span><span>YOLOv8</span><span>OCR</span><span>MediaPipe</span><span>Whisper</span><span>Signal EMG</span><span>Signal EEG</span></div></div>
-    <div class="sk"><h3><i>⌨️</i>Langages & outils</h3><div><span>Python</span><span>SQL</span><span>C / C++</span><span>MATLAB</span><span>Bash</span><span>Pandas</span><span>NumPy</span><span>Streamlit</span><span>Docker</span><span>pytest</span><span>Git</span><span>Linux</span></div></div>
-    <div class="sk"><h3><i>🔧</i>Embarqué, CAO & santé numérique</h3><div><span>Arduino</span><span>ESP32</span><span>Bluetooth</span><span>Flutter</span><span>SolidWorks</span><span>Fusion 360</span><span>FHIR</span><span>CDA</span><span>PACS Orthanc</span><span>UML</span></div></div>
+    <div class="sk"><h4>Machine learning &amp; deep learning</h4><p>scikit-learn, PyTorch, TensorFlow, Transformers, NLP, validation croisée, Random Forest, KNN, régression logistique</p></div>
+    <div class="sk"><h4>Computer vision &amp; signal</h4><p>YOLOv8, suivi d'objets, OCR, MediaPipe, Whisper, signaux EMG et EEG</p></div>
+    <div class="sk"><h4>Langages &amp; outils</h4><p>Python, SQL, C/C++, MATLAB, Bash · Pandas, NumPy, Streamlit · Git, Docker, pytest, Linux</p></div>
+    <div class="sk"><h4>Embarqué, CAO &amp; santé numérique</h4><p>Arduino, ESP32, Bluetooth, Flutter · SolidWorks, Fusion 360 · FHIR, CDA, PACS Orthanc, UML</p></div>
   </div>
-  <div class="duo">
-    <div class="sk"><h3><i>🌍</i>Langues</h3>
-      <div style="display:block">
-        <div class="lang">Français <em>natif</em></div>
-        <div class="lang">Néerlandais <em>natif</em></div>
-        <div class="lang">Anglais <em>professionnel · TOEIC 845</em></div>
-        <div class="lang">Espagnol <em>intermédiaire</em></div>
-      </div>
+  <div class="extra">
+    <div class="sk"><h4>Langues</h4>
+      <div class="row">Français <em>natif</em></div><div class="row">Néerlandais <em>natif</em></div><div class="row">Anglais <em>professionnel · TOEIC 845/990</em></div><div class="row">Espagnol <em>intermédiaire</em></div>
     </div>
-    <div class="sk"><h3><i>🤝</i>Bénévolat</h3>
-      <div style="display:block">
-        <div class="lang">ARA Refuge <em>refuge animalier</em></div>
-        <div class="lang">ITSOS <em>association</em></div>
-        <div class="lang">Dans Ma Rue <em>association</em></div>
-      </div>
+    <div class="sk"><h4>Engagement</h4>
+      <div class="row">ARA Refuge <em>refuge animalier</em></div><div class="row">ITSOS <em>association</em></div><div class="row">Dans Ma Rue <em>association</em></div>
     </div>
   </div>
 </div></section>
 
 <section id="contact" class="contact"><div class="wrap rv">
-  <p class="eyebrow">✦ Contact</p>
-  <h2>Et si la prochaine étoile<br>était <em>votre</em> projet ?</h2>
-  <p class="lede">Disponible pour un stage de 6 mois dès mars 2027, en machine learning, computer vision ou data science. Mobile partout en France.</p>
+  <h2>Discutons de votre stage.</h2>
+  <p>Disponible 6 mois à partir de mars 2027, en machine learning, computer vision ou data science. Je réponds sous 24 h.</p>
   <div class="actions">
-    <a href="mailto:michael.leblanc1305@gmail.com" class="b main">michael.leblanc1305@gmail.com</a>
+    <a href="mailto:michael.leblanc1305@gmail.com?subject=Stage%20de%20fin%20d'%C3%A9tudes%20-%20IA%20%2F%20Data" class="b main">✉ michael.leblanc1305@gmail.com</a>
     <a href="https://github.com/LEBLANC-Michael" target="_blank" class="b ghost">GitHub ↗</a>
   </div>
 </div></section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 Michaël Leblanc</span><span class="mono">Ciel généré en direct · aucune étoile n'a été maltraitée</span></div></footer>
+<footer>© 2026 Michaël Leblanc · Élève-ingénieur IA, EPISEN</footer>
 
 <script>
-const P=[
- {t:'Computer vision · Projet personnel',n:'Football Tactical AI',c:'#7ee3d0',d:"Un pipeline qui transforme une vidéo brute de match en analyse tactique et physique.",
-  l:["Détection des joueurs et du ballon (YOLOv8), suivi (ByteTrack) et lecture des numéros de maillot par OCR","Classification d'équipe par couleur de maillot et correction automatique des erreurs de suivi","Calibration du terrain par homographie : distances en mètres, vitesses en km/h, sprints","Livré avec dashboard Streamlit, interface en ligne de commande et tests pytest"],
-  k:'89,7 %',ks:"des détections classées dans la bonne équipe (contre 8,5 % en V1)",s:['Python','YOLOv8','ByteTrack','OCR','Streamlit','pytest'],r:'football-tactical-ai'},
- {t:'Optimisation · Climat · Projet personnel',n:'Contrail Route Optimizer',c:'#ffe8b0',d:"Un optimiseur d'altitude qui arbitre entre consommation de carburant et impact climatique des traînées de condensation.",
-  l:["Physique réelle de formation des traînées (critère de Schmidt-Appleman)","Données météo réelles (radiosondage) et modèle de consommation publié","Sur New York – Londres, 500 ft d'écart d'altitude suffisent à supprimer la traînée persistante","Validé par 9 tests automatisés, dont plusieurs comparés à des valeurs publiées"],
-  k:'+0,83 %',ks:"de carburant seulement pour éviter 5 540 km de traînées persistantes",s:['Python','pycontrails','MetPy','Streamlit','pytest'],r:'contrail-route-optimizer'},
- {t:'Spatial · Data · Projet personnel',n:'Orbital Collision Watch',c:'#a99bff',d:"Un dashboard qui détecte les rapprochements dangereux entre débris spatiaux et satellites actifs, à partir de données publiques.",
-  l:["Catalogues réels CelesTrak : débris de Cosmos 2251, Iridium 33, Fengyun-1C, Starlink, stations","Propagation d'orbites SGP4 vectorisée, le modèle utilisé en opérationnel","Détection de conjonctions et probabilité de collision (approximation de Chan)","Globe 3D animé avec curseur temporel et localisation exacte des débris"],
-  k:'SGP4',ks:"propagation orbitale réelle, pas une approximation géométrique",s:['Python','SGP4','CelesTrak','NumPy','Streamlit','3D'],r:'orbital-collision-watch'},
- {t:'Signal biomédical · Projet MESPI (équipe de 4)',n:'EMG Hand Gesture Classification',c:'#ff9eb5',d:"Reconnaître les gestes de la main à partir des signaux musculaires, pour commander une main prothétique.",
-  l:["Base NinaPro DB1 : 27 sujets, 52 mouvements, 10 électrodes","Extraction de caractéristiques (MAV, RMS, Waveform Length) sur fenêtres glissantes","Comparaison régression logistique, KNN et Random Forest en validation croisée à 5 plis","Prototype : ESP32, app Flutter en Bluetooth et main imprimée en 3D"],
-  k:'52',ks:"mouvements de la main modélisés à partir de 10 capteurs EMG",s:['Python','scikit-learn','NinaPro','ESP32','Flutter'],r:'emg-hand-gesture-classification'},
- {t:'NLP · Data · Projet personnel',n:'Brand Pulse',c:'#8fc7ff',d:"Mesurer l'image de marque de grandes entreprises à partir de ce que le public écrit en ligne.",
-  l:["Collecte via l'API YouTube Data v3 sur 12 semaines","Sentiment global et par aspect (qualité, design, service, prix) avec XLM-RoBERTa","Score net par marque et par aspect, résultats publiés dans un site de suivi hebdomadaire","Chaîne complète : collecte, nettoyage, modèle, agrégats, visualisation"],
-  k:'8 978',ks:"commentaires analysés par un modèle multilingue",s:['Python','Pandas','Transformers','XLM-RoBERTa','YouTube API'],r:'luxury-brand-pulse'}
-];
-const panel=document.getElementById('panel'),nodes=[...document.querySelectorAll('.node')];
-function show(i){const p=P[i];nodes.forEach((n,j)=>n.classList.toggle('on',j===i));
- panel.style.setProperty('--pc',p.c);
- panel.innerHTML='<div class="fade"><span class="tag">'+p.t+'</span><h3>'+p.n+'</h3><p>'+p.d+'</p><ul>'+p.l.map(x=>'<li>'+x+'</li>').join('')+'</ul></div><div class="kpi fade"><b>'+p.k+'</b><span>'+p.ks+'</span><div class="chips">'+p.s.map(x=>'<span>'+x+'</span>').join('')+'</div><a class="repo" target="_blank" href="https://github.com/LEBLANC-Michael/'+p.r+'">Voir le dépôt GitHub ↗</a></div>';}
-nodes.forEach(n=>n.onclick=()=>show(+n.dataset.i));show(0);
-// lignes de constellation
-function drawLines(){const d=document.getElementById('dome').getBoundingClientRect(),svg=document.getElementById('lines');
- const pts=nodes.map(n=>[parseFloat(n.style.left)/100*d.width,parseFloat(n.style.top)/100*d.height]);
- const L=[[4,0],[0,1],[1,2],[2,3],[1,3],[4,1]];
- svg.innerHTML=L.map(([a,b])=>'<line x1="'+pts[a][0]+'" y1="'+pts[a][1]+'" x2="'+pts[b][0]+'" y2="'+pts[b][1]+'"/>').join('');}
-drawLines();addEventListener('resize',drawLines);
-
-// ciel étoilé avec étoiles filantes et parallaxe
+// Ciel étoilé (parallaxe + étoiles filantes)
 const c=document.getElementById('sky'),x=c.getContext('2d');let W,H,S=[],F=[],sy=0;
 function init(){W=c.width=innerWidth;H=c.height=innerHeight;S=Array.from({length:Math.floor(W*H/2600)},()=>({x:Math.random()*W,y:Math.random()*H*2,r:Math.random()*1.4+.2,z:Math.random()*.6+.1,t:Math.random()*7,w:Math.random()<.12}))}
-init();addEventListener('resize',init);addEventListener('scroll',()=>{sy=scrollY;document.getElementById('nav').classList.toggle('solid',sy>40)});
+init();addEventListener('resize',init);addEventListener('scroll',()=>{sy=scrollY});
 function frame(){x.clearRect(0,0,W,H);
  const g=x.createRadialGradient(W*.75,H*.2,0,W*.75,H*.2,W*.7);g.addColorStop(0,'#16204a55');g.addColorStop(1,'#0000');x.fillStyle=g;x.fillRect(0,0,W,H);
  for(const s of S){s.t+=.015;let y=(s.y-sy*s.z)%(H*2);if(y<0)y+=H*2;if(y>H)continue;
   x.globalAlpha=.35+Math.sin(s.t)*.3+.3;x.fillStyle=s.w?'#ffe8b0':'#dfe6ff';x.beginPath();x.arc(s.x,y,s.r,0,7);x.fill()}
- if(Math.random()<.006)F.push({x:Math.random()*W,y:Math.random()*H*.5,l:0});
- for(const f of F){f.l+=1;const a=Math.max(0,1-f.l/50);x.globalAlpha=a;x.strokeStyle='#fff';x.lineWidth=1.2;x.beginPath();x.moveTo(f.x+f.l*9,f.y+f.l*4);x.lineTo(f.x+f.l*9-60,f.y+f.l*4-27);x.stroke()}
+ if(Math.random()<.005)F.push({x:Math.random()*W,y:Math.random()*H*.5,l:0});
+ for(const f of F){f.l+=1;x.globalAlpha=Math.max(0,1-f.l/50);x.strokeStyle='#fff';x.lineWidth=1.2;x.beginPath();x.moveTo(f.x+f.l*9,f.y+f.l*4);x.lineTo(f.x+f.l*9-60,f.y+f.l*4-27);x.stroke()}
  F=F.filter(f=>f.l<50);x.globalAlpha=1;requestAnimationFrame(frame)}
 frame();
-
-// apparition + compteurs
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
- e.target.querySelectorAll('[data-n]').forEach(b=>{if(b.done)return;b.done=1;const n=+b.dataset.n,dd=+(b.dataset.d||0);let t0=null;
-  const step=ts=>{t0=t0||ts;const p=Math.min((ts-t0)/1600,1),v=n*(1-Math.pow(1-p,3));b.textContent=v.toLocaleString('fr-FR',{minimumFractionDigits:dd,maximumFractionDigits:dd});if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)})
-}),{threshold:.2});
+// Apparition des sections + menu actif
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.08});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const links=[...document.querySelectorAll('nav ul a')];
+addEventListener('scroll',()=>{let cur='';document.querySelectorAll('section[id]').forEach(s=>{if(scrollY>=s.offsetTop-120)cur=s.id});links.forEach(l=>l.classList.toggle('act',l.getAttribute('href')==='#'+cur))});
 </script>
 </body>
 </html>
