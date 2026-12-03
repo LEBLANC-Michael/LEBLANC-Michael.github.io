@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Michael LEBLANC — Ingénieur IA</title>
+<meta name="description" content="Portfolio de Michael, étudiant ingénieur en IA (EPISEN) — Machine Learning, NLP, Computer Vision, Spatial.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#05070f; --bg2:#0b1020; --card:#0f1529cc; --line:#1d2742;
+  --txt:#e6ebff; --mute:#8b95b8; --accent:#7c9cff; --accent2:#4fe3c1; --warm:#ffb86b;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+#stars{position:fixed;inset:0;z-index:-1}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;backdrop-filter:blur(12px);background:#05070fb3;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-family:'JetBrains Mono',monospace;font-weight:500;color:var(--accent2)}
+nav ul{display:flex;gap:28px;list-style:none;font-size:.95rem;color:var(--mute)}
+nav ul a:hover{color:var(--txt)}
+header{min-height:100vh;display:flex;align-items:center}
+.tag{font-family:'JetBrains Mono',monospace;color:var(--accent2);font-size:.9rem;margin-bottom:18px}
+h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1.05;font-weight:700;letter-spacing:-.02em}
+h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:620px;color:var(--mute);font-size:1.15rem;margin:24px 0 36px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:12px 24px;border-radius:10px;font-weight:500;transition:.25s;border:1px solid var(--line)}
+.btn.primary{background:var(--accent);color:#05070f;border-color:var(--accent)}
+.btn.primary:hover{box-shadow:0 0 30px #7c9cff80;transform:translateY(-2px)}
+.btn:not(.primary):hover{border-color:var(--accent);color:var(--accent)}
+section{padding:110px 0}
+h2{font-size:2.2rem;margin-bottom:12px}
+h2 span{font-family:'JetBrains Mono',monospace;color:var(--accent);font-size:1.1rem;margin-right:10px}
+.sub{color:var(--mute);margin-bottom:48px;max-width:640px}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:start}
+.about p{color:var(--mute);margin-bottom:16px}
+.about strong{color:var(--txt)}
+.facts{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+.facts div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.facts div:last-child{border:none}
+.facts span:first-child{color:var(--mute)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:32px}
+.filters button{background:none;border:1px solid var(--line);color:var(--mute);padding:8px 16px;border-radius:999px;font:inherit;font-size:.9rem;cursor:pointer;transition:.2s}
+.filters button.on,.filters button:hover{border-color:var(--accent2);color:var(--accent2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;flex-direction:column;transition:.3s;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--x,50%) var(--y,0%),#7c9cff18,transparent 60%);opacity:0;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:#7c9cff66}
+.card:hover::before{opacity:1}
+.card .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.icon{font-size:1.8rem}
+.status{font-family:'JetBrains Mono',monospace;font-size:.72rem;padding:4px 10px;border-radius:999px;border:1px solid}
+.done{color:var(--accent2);border-color:#4fe3c155}
+.wip{color:var(--warm);border-color:#ffb86b55}
+.card h3{font-size:1.3rem;margin-bottom:10px}
+.card p{color:var(--mute);font-size:.95rem;flex:1}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.stack span{font-family:'JetBrains Mono',monospace;font-size:.75rem;background:#7c9cff14;color:var(--accent);padding:4px 10px;border-radius:6px}
+.card a.link{margin-top:18px;font-size:.9rem;color:var(--accent2)}
+.card a.link:hover{text-decoration:underline}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.skill h4{margin-bottom:14px;color:var(--accent2);font-weight:500}
+.skill ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.skill li{font-size:.9rem;border:1px solid var(--line);padding:5px 12px;border-radius:8px}
+.contact{text-align:center}
+.contact .sub{margin:0 auto 36px}
+.contact .btns{justify-content:center}
+footer{text-align:center;color:var(--mute);font-size:.85rem;padding:40px 0;border-top:1px solid var(--line)}
+.reveal{opacity:0;transform:translateY(30px);transition:.8s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:800px){.about{grid-template-columns:1fr}nav ul{display:none}}
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas>
+
+<nav><div class="wrap">
+  <a href="#" class="logo">~/michael</a>
+  <ul><li><a href="#about">À propos</a></li><li><a href="#projects">Projets</a></li><li><a href="#skills">Compétences</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<header><div class="wrap">
+  <p class="tag">&gt; Élève ingénieur en Intelligence Artificielle</p>
+  <h1>Bonjour, je suis <span class="grad">Michael</span>.<br>Je construis de l'IA utile.</h1>
+  <p class="lead">Étudiant à l'EPISEN (filière ITS), je conçois des modèles de Machine Learning, de NLP et de vision — des signaux biomédicaux jusqu'aux débris spatiaux. Je recherche un <strong style="color:var(--txt)">stage de fin d'études de 6 mois dès mars 2027</strong>.</p>
+  <div class="btns">
+    <a href="#projects" class="btn primary">Voir mes projets</a>
+    <a href="https://github.com/LEBLANC-Michael" target="_blank" class="btn">Mon GitHub</a>
+  </div>
+</div></header>
+
+<section id="about"><div class="wrap reveal">
+  <h2><span>01.</span>À propos</h2>
+  <div class="about">
+    <div>
+      <p>Je suis passionné par la rencontre entre <strong>l'intelligence artificielle</strong> et des domaines exigeants : <strong>santé, spatial, luxe</strong>.</p>
+      <p>Au fil de mes projets, j'ai travaillé sur la classification de signaux EMG, le deep learning appliqué au sommeil, la détection de contenus générés par IA et l'analyse de sentiment.</p>
+      <p>J'aime aussi transmettre : je crée des <strong>spectacles de planétarium</strong> et des expériences immersives (VR, serious games) pour rendre la science accessible.</p>
+    </div>
+    <div class="facts">
+      <div><span>École</span><span>EPISEN — ITS</span></div>
+      <div><span>Spécialité</span><span>IA / Data</span></div>
+      <div><span>Recherche</span><span>Stage 6 mois</span></div>
+      <div><span>Disponibilité</span><span>Mars 2027</span></div>
+      <div><span>Mobilité</span><span>IDF · Lille · Belgique</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap reveal">
+  <h2><span>02.</span>Projets</h2>
+  <p class="sub">Une sélection de projets en IA, data et expériences immersives.</p>
+  <div class="filters">
+    <button class="on" data-f="all">Tous</button>
+    <button data-f="ia">IA / ML</button>
+    <button data-f="nlp">NLP</button>
+    <button data-f="space">Aéro &amp; Spatial</button>
+    <button data-f="immersive">Immersif</button>
+  </div>
+  <div class="grid">
+
+    <article class="card" data-cat="ia">
+      <div class="top"><span class="icon">🦾</span><span class="status done">TERMINÉ</span></div>
+      <h3>EMG Hand Gesture Classification</h3>
+      <p>Reconnaissance de gestes de la main à partir de signaux électromyographiques (NinaPro DB1). Comparaison de plusieurs modèles et dashboard d'inférence interactif.</p>
+      <div class="stack"><span>Python</span><span>scikit-learn</span><span>LightGBM</span><span>Streamlit</span></div>
+      <a class="link" href="https://github.com/LEBLANC-Michael/emg-hand-gesture-classification" target="_blank">→ Voir le code</a>
+    </article>
+
+    <article class="card" data-cat="ia">
+      <div class="top"><span class="icon">🧠</span><span class="status done">PROJET D'ÉQUIPE</span></div>
+      <h3>DeepSleepNet — Sleep-EDF</h3>
+      <p>Reproduction de l'article DeepSleepNet (Supratak et al., 2017) : classification automatique des stades du sommeil à partir d'EEG mono-canal.</p>
+      <div class="stack"><span>PyTorch</span><span>CNN + BiLSTM</span><span>EEG</span></div>
+      <a class="link" href="https://github.com/sophni/projet_R10" target="_blank">→ Voir le code</a>
+    </article>
+
+    <article class="card" data-cat="ia nlp">
+      <div class="top"><span class="icon">🔍</span><span class="status wip">EN COURS</span></div>
+      <h3>TruthLens</h3>
+      <p>Détecteur de contenus générés par IA : identification d'images synthétiques et de textes produits par des LLM, avec score de confiance.</p>
+      <div class="stack"><span>Transformers</span><span>Computer Vision</span><span>FastAPI</span></div>
+    </article>
+
+    <article class="card" data-cat="nlp">
+      <div class="top"><span class="icon">💎</span><span class="status wip">EN COURS</span></div>
+      <h3>Luxury Brand Pulse</h3>
+      <p>Analyse de sentiment et suivi de l'image des grandes maisons de luxe sur les réseaux sociaux, avec tableau de bord des tendances.</p>
+      <div class="stack"><span>NLP</span><span>CamemBERT</span><span>Pandas</span><span>Plotly</span></div>
+      <a class="link" href="https://github.com/LEBLANC-Michael/luxury-brand-pulse" target="_blank">→ Voir le code</a>
+    </article>
+
+    <article class="card" data-cat="space ia">
+      <div class="top"><span class="icon">🛰️</span><span class="status wip">EN COURS</span></div>
+      <h3>Orbital Collision Watch</h3>
+      <p>Détection de conjonctions entre débris spatiaux et satellites actifs : propagation d'orbites, clustering ML du risque et visualisation 3D.</p>
+      <div class="stack"><span>SGP4</span><span>TLE</span><span>scikit-learn</span><span>Three.js</span></div>
+      <a class="link" href="https://github.com/LEBLANC-Michael/orbital-collision-watch" target="_blank">→ Voir le code</a>
+    </article>
+
+    <article class="card" data-cat="ia">
+      <div class="top"><span class="icon">⚽</span><span class="status wip">EN COURS</span></div>
+      <h3>Football Tactical AI</h3>
+      <p>Analyse tactique du football par l'IA : étude des positions et des schémas de jeu à partir de données de match.</p>
+      <div class="stack"><span>Python</span><span>Machine Learning</span></div>
+      <a class="link" href="https://github.com/LEBLANC-Michael/football-tactical-ai" target="_blank">→ Voir le code</a>
+    </article>
+
+    <article class="card" data-cat="space ia">
+      <div class="top"><span class="icon">✈️</span><span class="status wip">EN COURS</span></div>
+      <h3>Contrail Route Optimizer</h3>
+      <p>Optimisation de routes aériennes pour limiter la formation de traînées de condensation et réduire l'impact climatique de l'aviation.</p>
+      <div class="stack"><span>Python</span><span>Optimisation</span></div>
+      <a class="link" href="https://github.com/LEBLANC-Michael/contrail-route-optimizer" target="_blank">→ Voir le code</a>
+    </article>
+
+    <article class="card" data-cat="space immersive">
+      <div class="top"><span class="icon">🪐</span><span class="status done">TERMINÉ</span></div>
+      <h3>Planet Lander — Planétarium</h3>
+      <p>Spectacle immersif de tour du système solaire pour enfants et grand public : version cinématique automatisée + 9 modules pour présentation en direct.</p>
+      <div class="stack"><span>Stellarium</span><span>JavaScript</span><span>.ssc</span></div>
+    </article>
+
+    <article class="card" data-cat="immersive">
+      <div class="top"><span class="icon">🏥</span><span class="status wip">EN COURS</span></div>
+      <h3>Sim Pital — Serious Game</h3>
+      <p>Jeu de gestion d'hôpital en pixel art : tri des patients, affectation des soignants, arrivées selon une loi de Poisson et tutoriel interactif.</p>
+      <div class="stack"><span>Phaser</span><span>Vite</span><span>JavaScript</span></div>
+    </article>
+
+    <article class="card" data-cat="immersive">
+      <div class="top"><span class="icon">♻️</span><span class="status wip">EN COURS</span></div>
+      <h3>Tri de déchets en VR</h3>
+      <p>Expérience de réalité virtuelle sur Meta Quest 3 pour apprendre le tri sélectif de manière ludique et interactive.</p>
+      <div class="stack"><span>Unity</span><span>C#</span><span>Meta Quest 3</span></div>
+    </article>
+
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap reveal">
+  <h2><span>03.</span>Compétences</h2>
+  <p class="sub">Les outils que j'utilise au quotidien.</p>
+  <div class="skills">
+    <div class="skill"><h4>Langages</h4><ul><li>Python</li><li>SQL</li><li>C / Arduino</li><li>JavaScript</li><li>C#</li></ul></div>
+    <div class="skill"><h4>IA & Data</h4><ul><li>scikit-learn</li><li>PyTorch</li><li>Transformers</li><li>NLP</li><li>Pandas</li><li>NumPy</li></ul></div>
+    <div class="skill"><h4>Apps & Viz</h4><ul><li>Streamlit</li><li>Plotly</li><li>FastAPI</li><li>Phaser</li></ul></div>
+    <div class="skill"><h4>Immersif & Outils</h4><ul><li>Unity / VR</li><li>Vuforia (AR)</li><li>Stellarium</li><li>Git</li></ul></div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap reveal">
+  <h2><span>04.</span>Contact</h2>
+  <p class="sub">Je recherche un stage de fin d'études en IA / Data à partir de mars 2027. Échangeons !</p>
+  <div class="btns">
+    <a href="https://github.com/LEBLANC-Michael" target="_blank" class="btn primary">GitHub</a>
+  </div>
+</div></section>
+
+<footer>© 2026 Michael LEBLANC — Conçu avec ☕ et des étoiles</footer>
+
+<script>
+// Fond étoilé animé
+const c=document.getElementById('stars'),x=c.getContext('2d');let S=[];
+function init(){c.width=innerWidth;c.height=innerHeight;S=Array.from({length:Math.floor(c.width*c.height/5000)},()=>({x:Math.random()*c.width,y:Math.random()*c.height,r:Math.random()*1.3,s:Math.random()*.25+.05,t:Math.random()*6}))}
+function draw(){x.clearRect(0,0,c.width,c.height);for(const p of S){p.y-=p.s;p.t+=.02;if(p.y<0){p.y=c.height;p.x=Math.random()*c.width}x.globalAlpha=.4+Math.sin(p.t)*.35;x.fillStyle='#cfd8ff';x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}requestAnimationFrame(draw)}
+addEventListener('resize',init);init();draw();
+// Apparition au scroll
+const io=new IntersectionObserver(e=>e.forEach(i=>i.isIntersecting&&i.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// Filtres
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.filters button').forEach(o=>o.classList.remove('on'));b.classList.add('on');
+  const f=b.dataset.f;document.querySelectorAll('.card').forEach(k=>k.style.display=(f==='all'||k.dataset.cat.includes(f))?'':'none');
+});
+// Halo qui suit la souris
+document.querySelectorAll('.card').forEach(k=>k.onmousemove=e=>{const r=k.getBoundingClientRect();k.style.setProperty('--x',e.clientX-r.left+'px');k.style.setProperty('--y',e.clientY-r.top+'px')});
+</script>
+</body>
+</html>
